@@ -3051,6 +3051,43 @@ pre .javascript .function {
   line-height: 1.6;
   color: #666;
 }
+.home-news-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 24px 0;
+  padding: 4px 0;
+  border-bottom: 0;
+  color: #087d9e;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: left;
+  transition: color 0.15s ease;
+}
+.home-news-link:hover,
+.home-news-link:focus-visible {
+  color: #056579;
+}
+.home-news-link:focus-visible {
+  outline: 2px solid #087d9e;
+  outline-offset: 3px;
+}
+.home-news-link span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.home-news-link .fa {
+  flex: 0 0 20px;
+  width: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+.home-news-link .home-news-arrow {
+  margin-left: 2px;
+}
 .research-focus {
   margin: 24px 0 28px;
   padding: 20px 22px;
